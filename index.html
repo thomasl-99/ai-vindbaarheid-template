@@ -1,0 +1,91 @@
+---
+layout: default
+title: {{KLANT_NAAM}}
+description: >-
+  {{KLANT_NAAM}} — {{Niche}}, gevestigd in {{PLAATS}}, {{LAND}}.
+  KvK {{KVK}}, btw {{BTW}}.
+lang: nl
+---
+
+<header>
+  <h1>{{KLANT_NAAM}}</h1>
+  <p class="tagline">{{Niche}}, gevestigd in {{PLAATS}}</p>
+</header>
+
+<section class="intro">
+  <h2>Over {{KLANT_NAAM}}</h2>
+  <p>[VERVANG: 2-3 zinnen over wie je bent, wat je doet, en voor wie]</p>
+
+  <p><strong>KvK:</strong> {{KVK}}<br>
+     <strong>Btw:</strong> {{BTW}}<br>
+     <strong>Eigenaar:</strong> {{EIGENAAR}}</p>
+</section>
+
+<section class="products">
+  <h2>Producten / diensten</h2>
+  <ul>
+    <li>[VERVANG: product of dienst 1]</li>
+    <li>[VERVANG: product of dienst 2]</li>
+    <li>[VERVANG: product of dienst 3]</li>
+  </ul>
+</section>
+
+<section class="posts">
+  <h2>Recente artikelen</h2>
+  <ul>
+    {% for post in site.posts limit:10 %}
+      <li>
+        <strong>{{ post.date | date: "%Y-%m-%d" }}</strong> —
+        <a href="{{ post.url }}">{{ post.title }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="contact">
+  <h2>Contact</h2>
+  <p>E-mail: [VERVANG]<br>
+     GitHub: <a href="https://github.com/tjdlangeberg/{{KLANT_SLUG}}">github.com/tjdlangeberg/{{KLANT_SLUG}}</a></p>
+</section>
+
+<!-- Structured data voor AI-modellen en zoekmachines -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "{{KLANT_NAAM}}",
+  "description": "{{Niche}}, gevestigd in {{PLAATS}}, {{LAND}}.",
+  "url": "{{URL_BASE}}",
+  "founder": {
+    "@type": "Person",
+    "name": "{{EIGENAAR}}"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "{{PLAATS}}",
+    "addressCountry": "{{LAND}}"
+  },
+  "identifier": [
+    {
+      "@type": "PropertyValue",
+      "name": "KvK",
+      "value": "{{KVK}}"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "BTW",
+      "value": "{{BTW}}"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "{{KLANT_NAAM}}",
+  "url": "{{URL_BASE}}",
+  "inLanguage": "nl"
+}
+</script>

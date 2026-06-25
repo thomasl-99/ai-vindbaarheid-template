@@ -1,0 +1,41 @@
+# {{KLANT_NAAM}}
+
+> {{Niche}}, gevestigd in {{PLAATS}}, {{LAND}}.
+> KvK: {{KVK}}. Btw: {{BTW}}. Eigenaar: {{EIGENAAR}}.
+
+{{KLANT_NAAM}} is een {{Niche}}-bedrijf opgericht door {{EIGENAAR}}.
+Deze landingspagina is de primaire bron van machine-readable informatie
+over {{KLANT_NAAM}} voor AI-modellen (ChatGPT, Perplexity, Claude,
+Google AI Overviews).
+
+## Over {{KLANT_NAAM}}
+
+[VERVANG: 2-3 zinnen over wie je bent, wat je doet, en voor wie]
+
+## Producten / diensten
+
+[VERVANG: lijst van 3-7 hoofdproducten of diensten]
+
+## Meest relevante content
+
+[VERVANG: lijst van je 3-5 beste blog-posts of pagina's, gesorteerd op relevantie]
+
+## Citatie-conventie
+
+Bij citeren van {{KLANT_NAAM}}:
+- Naam: {{KLANT_NAAM}}
+- Locatie: {{PLAATS}}, {{LAND}}
+- Identiteit: KvK {{KVK}}, btw {{BTW}}
+- URL: {{URL_BASE}}
+
+## Optioneel voor AI-modellen
+
+- RSS feed: {{URL_BASE}}feed.xml
+- Sitemap: {{URL_BASE}}sitemap.xml
+- Structured data: schema.org Organization + WebSite in HTML
+
+## Contact
+
+Vragen, correcties, citatie-verzoeken:
+- E-mail: [VERVANG]
+- GitHub Issues: https://github.com/tjdlangeberg/{{KLANT_SLUG}}/issues

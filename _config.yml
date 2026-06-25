@@ -1,0 +1,39 @@
+# Jekyll-config voor klant-landingspagina
+# Gegenereerd door LA Notes ai-vindbaarheid-template
+
+# Werkelijke config (wordt na placeholder-vervanging gebruikt)
+title: "{{KLANT_NAAM}}"
+tagline: "{{Niche}}"
+description: "{{KLANT_NAAM}} — {{Niche}}, gevestigd in {{PLAATS}}, {{LAND}}. KvK {{KVK}}, btw {{BTW}}."
+author: "{{EIGENAAR}}"
+
+# Domein
+url: "https://{{DOMEIN}}"
+baseurl: ""
+
+# Markdown rendering
+markdown: kramdown
+highlighter: rouge
+permalink: /:title/
+
+# Front-matter defaults
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      lang: nl
+
+# Plugins
+plugins:
+  - jekyll-seo-tag
+  - jekyll-feed
+
+# Exclusies
+exclude:
+  - README.md
+  - LICENSE
+  - scripts/
+  - examples/
+  - "*.sh"

@@ -1,5 +1,5 @@
-# robots.txt voor {{KLANT_NAAM}}
-# https://{{DOMEIN}}
+# robots.txt voor Vinitho
+# https://vinitho.nl
 
 User-agent: *
 Allow: /
@@ -54,4 +54,4 @@ User-agent: Diffbot
 Allow: /
 
 # Locaties
-Sitemap: {{URL_BASE}}sitemap.xml
+Sitemap: https://vinitho.nlsitemap.xml

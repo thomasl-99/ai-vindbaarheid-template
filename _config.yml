@@ -2,13 +2,13 @@
 # Gegenereerd door LA Notes ai-vindbaarheid-template
 
 # Werkelijke config (wordt na placeholder-vervanging gebruikt)
-title: "{{KLANT_NAAM}}"
-tagline: "{{Niche}}"
-description: "{{KLANT_NAAM}} — {{Niche}}, gevestigd in {{PLAATS}}, {{LAND}}. KvK {{KVK}}, btw {{BTW}}."
-author: "{{EIGENAAR}}"
+title: "Vinitho"
+tagline: "Italiaanse wijnimport"
+description: "Vinitho — Italiaanse wijnimport, gevestigd in Amstelveen, Nederland. KvK 97388505, btw NL005266959B81."
+author: "Thomas Langeberg"
 
 # Domein
-url: "https://{{DOMEIN}}"
+url: "https://vinitho.nl"
 baseurl: ""
 
 # Markdown rendering

@@ -1,14 +1,14 @@
 /* TEAM */
-{{KLANT_NAAM}} — {{Niche}}
-Eigenaar: {{EIGENAAR}}
-Locatie: {{PLAATS}}, {{LAND}}
-KvK: {{KVK}}
-BTW: {{BTW}}
+Vinitho — Italiaanse wijnimport
+Eigenaar: Thomas Langeberg
+Locatie: Amstelveen, Nederland
+KvK: 97388505
+BTW: NL005266959B81
 Contact: [VERVANG: e-mail of contactformulier-URL]
 
 /* SITE */
-Laatste update: {{DATUM}}
-URL: {{URL_BASE}}
+Laatste update: 2026-06-24
+URL: https://vinitho.nl
 Taal: Nederlands (primair)
 
 /* STRUCTURED DATA MANIFEST */
@@ -29,7 +29,7 @@ Taal: Nederlands (primair)
 /* TECHNOLOGY */
 Gehost op: GitHub Pages
 Template: ai-vindbaarheid-template van LA Notes
-Onderhouden door: {{EIGENAAR}}
+Onderhouden door: Thomas Langeberg
 
 /* LICENSE */
 Content: [VERVANG: kies licentie, bijv. CC BY-SA 4.0]
